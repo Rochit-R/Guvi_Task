@@ -1,0 +1,30 @@
+[
+  {
+    "id": "F-1001",
+    "airline": "IndiGo",
+    "origin": "DEL",
+    "origin_city": "Delhi",
+    "destination": "GOI",
+    "destination_city": "Goa",
+    "departure": "2025-02-12T14:00:00",
+    "arrival": "2025-02-12T16:00:00",
+    "duration_mins": 120,
+    "price": 4800,
+    "stops": 0,
+    "fare_class": "Economy"
+  },
+  {
+    "id": "F-1002",
+    "airline": "Air India",
+    "origin": "DEL",
+    "origin_city": "Delhi",
+    "destination": "GOI",
+    "destination_city": "Goa",
+    "departure": "2025-02-12T09:00:00",
+    "arrival": "2025-02-12T11:20:00",
+    "duration_mins": 140,
+    "price": 5200,
+    "stops": 0,
+    "fare_class": "Economy"
+  }
+]

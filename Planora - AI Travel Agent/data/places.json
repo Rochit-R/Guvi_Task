@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P-3001",
+    "name": "Baga Beach",
+    "city": "Goa",
+    "type": "beach",
+    "rating": 4.4,
+    "description": "Popular beach known for water sports and nightlife."
+  },
+  {
+    "id": "P-3002",
+    "name": "Basilica of Bom Jesus",
+    "city": "Goa",
+    "type": "heritage",
+    "rating": 4.6,
+    "description": "UNESCO heritage site with historic architecture."
+  },
+  {
+    "id": "P-3003",
+    "name": "Calangute Beach",
+    "city": "Goa",
+    "type": "beach",
+    "rating": 4.2,
+    "description": "Large beach with water sports and vendors."
+  }
+]

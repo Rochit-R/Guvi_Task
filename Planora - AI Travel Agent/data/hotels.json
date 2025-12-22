@@ -1,0 +1,22 @@
+[
+  {
+    "id": "H-2001",
+    "name": "Sea View Resort",
+    "city": "Goa",
+    "rating": 4.0,
+    "price_per_night": 3200,
+    "stars": 4,
+    "distance_from_center_km": 1.8,
+    "amenities": ["wifi", "breakfast", "pool"]
+  },
+  {
+    "id": "H-2002",
+    "name": "Budget Inn",
+    "city": "Goa",
+    "rating": 3.6,
+    "price_per_night": 1800,
+    "stars": 3,
+    "distance_from_center_km": 3.5,
+    "amenities": ["wifi", "parking"]
+  }
+]
